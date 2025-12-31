@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36705.20
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FisrtCode", "FisrtCode\FisrtCode.vcxproj", "{2559DD64-A3DA-4EFE-A2E5-DFACAFE1C5E9}"
 EndProject
@@ -124,6 +124,8 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Auto-Rgister-Static", "Auto-Rgister-Static\Auto-Rgister-Static.vcxproj", "{44164450-5386-49FA-A281-4C2E1DE075D6}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Extern", "Extern\Extern.vcxproj", "{F4C4D211-8BB0-4ACC-B52F-7434B1DA2536}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ForRangeDeclaration", "ForRangeDeclaration\ForRangeDeclaration.vcxproj", "{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -621,6 +623,14 @@ Global
 		{F4C4D211-8BB0-4ACC-B52F-7434B1DA2536}.Release|x64.Build.0 = Release|x64
 		{F4C4D211-8BB0-4ACC-B52F-7434B1DA2536}.Release|x86.ActiveCfg = Release|Win32
 		{F4C4D211-8BB0-4ACC-B52F-7434B1DA2536}.Release|x86.Build.0 = Release|Win32
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Debug|x64.ActiveCfg = Debug|x64
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Debug|x64.Build.0 = Debug|x64
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Debug|x86.ActiveCfg = Debug|Win32
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Debug|x86.Build.0 = Debug|Win32
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Release|x64.ActiveCfg = Release|x64
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Release|x64.Build.0 = Release|x64
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Release|x86.ActiveCfg = Release|Win32
+		{AF720D53-39DD-4BB0-BD49-AD87E7A518D3}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
